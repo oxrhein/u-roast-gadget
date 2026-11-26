@@ -6,13 +6,15 @@ to entry.txt. Stdlib only, no network, deterministic.
 
 import os
 
+ROAST_LINE = (
+    "My laptop fan spins up like a jet engine just to open Slack - "
+    "it's not a laptop, it's a space heater with Wi-Fi."
+)
+
 
 def build_line():
     """Return the roast line, unchanged from the submitted entry."""
-    return (
-        "My laptop fan spins up like a jet engine just to open Slack - "
-        "it's not a laptop, it's a space heater with Wi-Fi."
-    )
+    return ROAST_LINE
 
 
 def main():
